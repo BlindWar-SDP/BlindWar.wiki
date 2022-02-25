@@ -43,6 +43,12 @@ Solo/Multiplayer Mode :
 Offline mode : 
 - Works with local Music
 
+Funny modes : 
+- Inverted Music
+- x2 Mode
+- x0.25 Mode
+- Nightcore Mode
+
 --------------------------------------------------------
 ## Facultatives
 

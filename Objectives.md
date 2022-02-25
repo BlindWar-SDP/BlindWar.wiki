@@ -1,4 +1,4 @@
-##Main
+## Main
 
 Interfaces : Profile Page/Main Menu/Solo Mode/Login/Tutorial page
 
@@ -24,7 +24,8 @@ Tutorial page :
 - Microphone to say the answers
 - Game over Page
 
-##Secondary
+----------------------------------------------
+## Secondary
 
 Multiplayer Mode : 
 - Connect to someone
@@ -42,7 +43,8 @@ Solo/Multiplayer Mode :
 Offline mode : 
 - Works with local Music
 
-##Facultatives
+--------------------------------------------------------
+## Facultatives
 
 Offline mode : 
  - Works with cached music random

@@ -1,0 +1,51 @@
+##Main
+
+Interfaces : Profile Page/Main Menu/Solo Mode/Login/Tutorial page
+
+Profile Page : 
+- Pseudo
+
+Main Menu : 
+- Access to Solo/Multi/pseudo
+
+Login : 
+- Default when app launched -> access to Main Menu
+
+Solo Mode : 
+- Music on server
+- Microphone to say the answers
+- Game over Page
+
+Login Page : 
+- Google Auth
+
+Tutorial page : 
+- 10 Local Music 
+- Microphone to say the answers
+- Game over Page
+
+##Secondary
+
+Multiplayer Mode : 
+- Connect to someone
+- Music stop when someone win
+- Game over page
+- Matchmaking + ranking
+
+Profile Page : 
+- Avatar
+- Statistics
+
+Solo/Multiplayer Mode : 
+- Animation while music is playing
+
+Offline mode : 
+- Works with local Music
+
+##Facultatives
+
+Offline mode : 
+ - Works with cached music random
+
+Solo Mode : 
+- Works with Spotify

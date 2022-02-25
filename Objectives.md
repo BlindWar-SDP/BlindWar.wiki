@@ -35,7 +35,7 @@ Multiplayer Mode :
 
 Profile Page : 
 - Avatar
-- Statistics
+- Statistics(WinRate,ranking,elo?,time played)
 
 Solo/Multiplayer Mode : 
 - Animation while music is playing

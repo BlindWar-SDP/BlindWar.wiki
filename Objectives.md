@@ -29,7 +29,7 @@ Tutorial page :
 
 Multiplayer Mode : 
 - Connect to someone
-- Music stop when someone win
+- Music stop when someone wins
 - Game over page
 - Matchmaking + ranking
 

@@ -4,9 +4,12 @@ Interfaces : Profile Page/Main Menu/Solo Mode/Login/Tutorial page
 
 Profile Page : 
 - Pseudo
+- Stats
+-(Edit profile)
 
 Main Menu : 
 - Access to Solo/Multi/Profile
+- Logout
 
 Login : 
 - Default when app launched -> access to Main Menu

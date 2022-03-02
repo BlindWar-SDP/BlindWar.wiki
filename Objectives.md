@@ -6,7 +6,7 @@ Profile Page :
 - Pseudo
 
 Main Menu : 
-- Access to Solo/Multi/pseudo
+- Access to Solo/Multi/Profile
 
 Login : 
 - Default when app launched -> access to Main Menu

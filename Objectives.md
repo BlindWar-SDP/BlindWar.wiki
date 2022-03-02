@@ -43,6 +43,10 @@ Solo/Multiplayer Mode :
 Offline mode : 
 - Works with local Music
 
+Main Mode :
+- Music start at beginning
+- Music start at random time
+
 Funny modes : 
 - Inverted Music
 - x2 Mode

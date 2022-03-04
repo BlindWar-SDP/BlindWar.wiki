@@ -7,12 +7,21 @@ Conventions are taken from the official site of [Kotlin](https://kotlinlang.org/
 # PR conventions
 
 Before pull request, merge main to avoid merge conflict : 
+
 git checkout main
+
 git pull
+
 git checkout yourBranch
+
 git merge main
+
 resolve conflicts locally
+
 git add *
+
 git commit -am""
+
 git push
+
 PR

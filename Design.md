@@ -10,6 +10,7 @@ Palette Generator : https://coolors.co/
 
 Ideas : 
 
+- https://coolors.co/1c3144-d00000-ffba08-a2aebb-3f88c5
 
 ---------------------------------------------
 

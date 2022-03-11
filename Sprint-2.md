@@ -32,9 +32,9 @@ After making a choice for this, I set it up, which went smoothly until the testi
 
 ## Joris
 
-I chose the to work on the voice recognition.
+I chose the to work on the voice recognition. First I searched, what was possible to do, Two solutions : SpeechRecognition class in Android or a 3rd party library. Speech Recognition class works only online so I decided to use a 3rd party library for the offline use of BlindWar.
 
-After having found a corresponding library I integrated it into the app. The tests however made the end of the sprint rather stressful.
+After having found a corresponding library I integrated it into the app(Vosk). The tests however made the end of the sprint rather stressful. To show what is possible with Vosk, I added the demo from the library itself to our project.
 
 ## Artur (scrum master)
 

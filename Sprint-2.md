@@ -21,7 +21,7 @@ My estimates were slightly off since debugging took more time than I thought it 
 My work consisted of making the tutorial and looking into design choices for the actual game part.
 
 My research task went according to plan, I explored different solutions for audio visualization and adding album covers.
-I ---
+My estimate for the research part was correct, however the tutorial part took more time than expected because of bugs and testing issues I did not foresee.
 
 ## Paul
 

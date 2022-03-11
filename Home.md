@@ -5,6 +5,7 @@ Welcome to the BlindWar wiki!
 ---
 
 #### useful link
-- [GitHub - SDP](https://github.com/sweng-epfl/public/tree/main/sdp)
+- [SDP - DSLab](https://dslab.epfl.ch/teaching/sweng/proj)
+- [SDP - GitHub](https://github.com/sweng-epfl/public/tree/main/sdp)
 - [Code Climate](https://codeclimate.com/github/BlindWar-SDP/BlindWar)
 - [Cirrus-CI](https://cirrus-ci.com/github/BlindWar-SDP/BlindWar)

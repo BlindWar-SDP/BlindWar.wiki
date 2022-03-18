@@ -12,8 +12,9 @@ My estimates were not so good as I had some trouble with the distant database, a
 
 ## Naël
 My work consisted of making the tutorial good looking, and improve the logic of non-classic mode.\
-I used the Spotify's API in order to retrieve the song's album cover, which is shown as soon as the answer is given. I also implement the Gameover view, which ends the party. The gameplay is thus more friendly.\
-My time estimate were good, even if misestimate the testing part of the external API.
+I implemented some of Spotify's API in order to retrieve the song's album cover, which is shown as soon as the answer is given. I helped implementing the game logic by correcting some bugs, adding the score and some transition logic.\
+My time estimate for the Song Summary part was good, but did not have time to completely implement the API using a clean architecture.\
+My time estimate for the game logic was correct.
 
 ## Paul (scrum master)
 I worked on testing the login system.\

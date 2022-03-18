@@ -2,7 +2,7 @@
 
 ## Mathias
 My task was to implement the game logic in tutorial, a cyclic way.\
-I managed to add some randomness in music order of playing in the tutorial, avoiding having twice in a row the same music. I did had a little trouble on how to manage how the tutorial/game ends. but now it is ok.\
+I managed to add some randomness in music order and time of start in the tutorial, avoiding having twice in a row the same music. I did had a little trouble on how to manage how the tutorial/game ends. but now it is ok.\
 Overall my estimates were quite good.
 
 ## Henrique

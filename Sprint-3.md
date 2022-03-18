@@ -21,7 +21,7 @@ After making a choice on how to login the app, I search how to test the differen
 My time estimate was quite wrong, I did pass hours managing how to test the login FirebaseUI, but in vain.
 
 ## Joris
-I had to chose the threshold and the little adaptations required about validate or not the given answer (speech recognition). And I had to improve the online experience by implementing the Google Speech Recognition library, instead of the offline Vostock library.\
+I had to chose the threshold and the little adaptations required about validate or not the given answer (speech recognition). And I had to improve the online experience by implementing the Google Speech Recognition library, instead of the offline Vosk library.\
 I did fall ill this sprint, which prevent me to work as much/well as I planed to do. Thus, I manage to complete one of the two assigned sprint task.
 
 ## Artur

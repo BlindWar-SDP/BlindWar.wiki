@@ -1,4 +1,4 @@
-# Summary for Sprint 2
+# Summary for Sprint 3
 
 ## Mathias
 

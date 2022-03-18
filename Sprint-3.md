@@ -25,8 +25,8 @@ I had to chose the threshold and the little adaptations required about validate 
 I did fall ill this sprint, which prevent me to work as much/well as I planed to do. Thus, I manage to complete one of the two assigned sprint task.
 
 ## Artur
-My work consisted link the profile page to the App's design code and to implement the user's statistic.\
-this week's work was good to me. I did manage how to reach my goal. These parts are not finished yet, but as it was not the goal, this is fine. Thus, we have a strong skeleton on user's play results.
+My work consisted linking the profile page to the App's design code and implementing the statistics interface.\
+I did managed to complete both tasks. I also had to spend some time on debugging, because of codeclimate/jacoco.
 
 ## Overall team
 This sprint was not as successful as the previous one, but it's fine as we still manage to enhance the app UX and its interfaces.\

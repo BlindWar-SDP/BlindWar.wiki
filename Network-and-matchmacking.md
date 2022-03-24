@@ -1,0 +1,6 @@
+# Research about the network APIs
+Android offers a Nearby Connections API (I have already used this API). It's a high level API that enables communication between devices located in the same subnet or close. For the game, we need "distant" connection. For this purpose, we would need to use the Socket class (I have already used this API). We need a device who play the role of "server". It will wait for the other players of a game to connect to it and create a connection socket for each of them.
+
+The server would orchestrate the game. The game is composed of multiple rounds that represent one music. To start simple, every client will download the music that will play at the start of a game. Then, using the protocol described below, the server will inform everybody that they must start the music. Each player will play as in solo mode, however, when a good guess is made, they will inform the server. Thus, the latter could update the state of the game and inform the other players of this success.
+
+Once again, to start simple, we will connect to a party by using the IP address of the server. The server, will use an interface that print its IP while waiting to others to connect, then, with a button, it will launch the game. This first approach is far simpler than the matchmaking, but by doing so, we could first focus on the network and the protocol.

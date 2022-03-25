@@ -14,7 +14,7 @@ I implemented another possibility for the voice recognition using google's voice
 The login should now be implemented correctly for this sprint. I had still some issues to fix, in particular with String value in a XML file. But I made sure to be able to do a PR. this week.
 
 # Naël
-I finalized last week's PR. I also worked on a like button for the music. I refactored the Controller part of the game.
+I finalized last week's PR. I also worked on a like button for the music. I refactored the Controller part of the game. I also had to cooperate with Mathias and Joris for the actual game part of the app.
 
 # Overall
 

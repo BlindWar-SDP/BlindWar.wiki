@@ -8,7 +8,7 @@ I worked on the design of the user profile and statistics page. I noticed that s
 I came up with a plan and design for the online part of the app(multiplayer), which has been approved by the team. I had some problems with some XML files. I also improved the solo part of the game.
 
 # Joris
-I implemented another possibility for the voice recognition using google's voice recognition. It was a bit easier to handle the other alternative, but the result where not that much better. I also worked on the class hierarchy for the voice recognition.
+I implemented another possibility for the voice recognition using android voice recognition. It was a bit easier to handle the other alternative, but the result where not that better. I also worked on the class hierarchy for the voice recognition. Now, speech recognition can be handled from any activity. To use the application offline, I added the possibility to use a keyboard. This feature works offline and online. The user has just to touch a button and the text will be displayed.
 
 # Paul
 The login should now be implemented correctly for this sprint. I had still some issues to fix, in particular with String values in an XML file. But I made sure to be able to do a PR this week.

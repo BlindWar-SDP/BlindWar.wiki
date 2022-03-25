@@ -17,7 +17,9 @@ The login should now be implemented correctly for this sprint. I had still some 
 I finalized last week's PR. I also worked on a like button for the music. I refactored the Controller part of the game.
 
 # Overall
-We had our first week with the new stand up meeting schedule (Tuesday and Thursday). It was a significant improvement and it would be probably even better once we are used to this new pace. We had several tasks that needed synchronization between team members, which we handled mostly fine but could be still better. Also, the goal of this week was that everyone would make a PR. The new stand up meeting schedule helped this purpose.
+
+We had our first week with the new stand up meeting schedule (Tuesday and Thursday). Everyone was here at the meetings and worked on his tasks. Also the team member where very open on cooperation.
+The new schedule was a significant improvement and it will be probably even better once we are used to this new pace. We had several tasks that needed synchronization between team members, which we handled mostly fine but could be still better. Also, the goal of this week was that everyone would make a PR. The new stand up meeting schedule helped this purpose.
 
 
 

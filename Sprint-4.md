@@ -14,7 +14,8 @@ I implemented another possibility for the voice recognition using android voice 
 The login should now be implemented correctly for this sprint. I had still some issues to fix, in particular with String values in an XML file. But I made sure to be able to do a PR this week.
 
 # Naël
-I finalized last week's PR. I also worked on a like button for the music. I refactored the Controller part of the game. I also had to cooperate with Mathias and Joris for the actual game part of the app. I had issues with tests working locally, but not on Cirrus.
+I added some tests for classes that were lacking coverage. My tasks for the week were to implement the game logic, add a menu that would summarize the game played by an user and make the overall design of the tutorial section look good. 
+My estimate for the game logic and game summary fragment was good but I underestimated the time needed to troubleshot tests issues linked to Cirrus only.
 
 # Overall
 

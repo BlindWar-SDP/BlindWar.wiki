@@ -2,7 +2,7 @@
 I connected the authentication of the app with the user database. I had to synchronize my work with some other team mates since we were working on the same classes. We did our best(discord calls), but still it wasn't ideal, in particular I needed something that was part of somebody else's task. Finally, I decided to work on the image database for the profile picture feature. I had trouble testing and also because some tests where working locally but not on Cirrus.
 
 # Artúr 
-I worked on the design of the user profile and statistics page. I noticed that some tasks that I wanted to do were also being done by other, so I had to discuss on what would be done by who. I used the color palette that was chosen by the team for the design.
+I worked on the design of the user profile and statistics page. I noticed that some tasks that I wanted to do were also being done by others, so we had to discuss on what would be done by who. I used the color palette that was chosen by the team for the design. Debugging took me a bit more time than it should have.
 
 # Mathias
 I came up with a plan and design for the online part of the app(multiplayer), which has been approved by the team. I had some problems with some XML files. I also improved the solo part of the game.

@@ -10,7 +10,7 @@ My task for this week was to add a draw logic to the statistics, finish linking 
 
 
 # Joris (Scrum master)
-I added the possibility to recognize any language with the Speech Recognizer. I removed a lot of warnings from the past sprint(imports/formats/missing attributes). I added a Levenstein distance algorithm to test if a title is correct. Finally, I helped to fix some problems in our test.
+I added the possibility to recognize any language with the Speech Recognizer. I removed a lot of warnings from the past sprint(imports/formats/missing attributes). I added a Levenshtein distance algorithm to test if a title is correct. Finally, I helped to fix some problems in our test.
 
 # Paul
 I adapted the login interface to respect the app them for users to get a better a UX. Moreover I added a function to check if we have internet access which will be useful in our management of offline/online mode, but we still need to complement offline mode implementation. I improve some activity tests, and read some documentations about local memory storage for offline mode.

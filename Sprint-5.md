@@ -13,7 +13,7 @@ My task for this week was to add a draw logic to the statistics, finish linking 
 I added the possibility to recognize any language with the Speech Recognizer. I removed a lot of warnings from the past sprint(imports/formats/missing attributes). I added a Levenstein distance algorithm to test if a title is correct. Finally, I helped to fix some problems in our test.
 
 # Paul
-I adapted the login interface to get a better a UX. Moreover I added a function to check if we are connected to internet which will be useful in our management of offline/online mode
+I adapted the login interface to respect the app them for users to get a better a UX. Moreover I added a function to check if we have internet access which will be useful in our management of offline/online mode, but we still need to complement offline mode implementation. I improve some activity tests, and read some documentations about local memory storage for offline mode.
 
 # Naël
 My tasks were to implement the mode selection and correct some problems related to User Experience. My time estimate was slightly off as I had to refactor some of the code of the previous weeks and face unexpected problems with Cirrus. I believe that the time spent refactoring was necessary to scale the game and will be beneficial for the next sprints.

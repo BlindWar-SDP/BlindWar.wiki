@@ -1,5 +1,5 @@
  # Henrique
-
+J'ai terminé la gestion de l'image de l'utilisateur. Elle peut être choisie par l'utilisateur, sauvegardée et affichée. Paul m'a aidé à résoudre un problème lors de mes tests
 
 # Artúr 
 My task for this week was to add a draw logic to the statistics, finish linking it to the user db and do some research on hosting multiplayer games on a given device. In the end I also added a proper ELO algorithm. I had other projects to work on, so I wasn't able to work as much as I wanted, and my code may need some rethinking eventually, but I was able to finish all my tasks.
@@ -8,7 +8,7 @@ My task for this week was to add a draw logic to the statistics, finish linking 
 
 
 # Joris (Scrum master)
-
+I added the possibility to recognize any language with the Speech Recognizer. I removed a lot of warnings from the past sprint(imports/formats/missing attributes). I added a Levenstein distance algorithm to test if a title is correct. Finally, I helped to fix some problems in our test.
 
 # Paul
 

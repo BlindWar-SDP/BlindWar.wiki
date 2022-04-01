@@ -14,7 +14,7 @@ My task for this week was to add a draw logic to the statistics, finish linking 
 
 
 # Naël
-
+My tasks were to implement the mode selection and correct some problems related to User Experience. My time estimate was slightly off as I had to refactor some of the code of the previous weeks and face unexpected problems with Cirrus. I believe that the time spent refactoring will be beneficial for the next sprints and was necessary to scale the game.
 
 # Overall
 

@@ -7,7 +7,7 @@ I finished the management of the user image. It can be chosen by the user on its
 My task for this week was to add a draw logic to the statistics, finish linking it to the user db and do some research on hosting multiplayer games on a given device. In the end I also added a proper ELO algorithm. I had other projects to work on, so I wasn't able to work as much as I wanted, and my code may need some rethinking eventually, but I was able to finish all my tasks.
 
 # Mathias
-
+My task was to clean the code for the solo game. I construct an abstraction layer (based on Nael's code) for the music location (local storage or assets). I met a bug where FileDescriptor for assets and the one for local storage does not behave the same (I read about an obscure bug). I couldn't think about the multiplayer since this refactoring take me too much time. The refactoring enables me to uncomment some tests that would not have worked before (and remove some duplicates codes) and therefore, upgrade the test coverage !.
 
 # Joris (Scrum master)
 I added the possibility to recognize any language with the Speech Recognizer. I removed a lot of warnings from the past sprint(imports/formats/missing attributes). I added a Levenshtein distance algorithm to test if a title is correct. Finally, I helped to fix some problems in our test.

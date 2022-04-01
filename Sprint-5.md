@@ -1,6 +1,6 @@
  # Henrique
 
-I finished the management of the user image. It can be choose by the user on its smartphone, then It is saved and displayed. Paul helped me on a problem with the tests.
+I finished the management of the user image. It can be chosen by the user on its smartphone, then it is saved and displayed each time the user logs in. I also finished synchronizing the user info with the database, so now they are displayed correctly and saved each time the user logs in and logs out. I made some changes based on PR reviews. Paul helped me on a problem with the tests.
 
 
 # Artúr 

@@ -18,7 +18,7 @@ I start the week by upgrading guessing system which improve a lot the user exper
 I had some problems running the tests on the main branch, which was a real issue (and not the one I have assigned myself :) ). Finally, after some teamwork and good advice from the scrum Master, I could run the tests. I had some new properties for the player which can be modified by the user. In the database, I've tried to make the username unique but, I met a problem: if a user create an account while offline, how to check that its name is unique ? We must discuss that with the team and take some decision during the next sprint.
 
 # Naël
-
+I had to implement the playlist selection feature : this task went smoothly and more or less follows my time estimate. I took extra time to correct issues related to some layouts that were not adapted to certain screen sizes, as well as refactor part of the project to enhance the coverage of the test. 
 
 
 # Overall

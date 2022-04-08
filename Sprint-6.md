@@ -9,6 +9,8 @@ I write the multiplayer menu layout and placed back buttons on every interface. 
 
 # Mathias(Scrum master)
 
+I have reworked the sound implementation as we can easily play music from local storage, assets folder and online URL. I did not have the time to start a music on the server but it will be my first preoccupation for the next sprint. I refactor the code to to get consistent naming convention over the project.
+
 # Joris 
 
 I start the week by upgrading guessing system which improve a lot the user experience on the game. Firstly, voice recognition has been implemented. Secondly, the game will constantly guess the name of the song without writing an error. When the user write 3/4 of a right answer, it counts as a win ! If the user click on the guess button, the game tell him that they is wrong. On the second part of the week I dug into multiplayer logic and found a tutorial which I have linked in my issue. I have started implemented some codes for that purpose.

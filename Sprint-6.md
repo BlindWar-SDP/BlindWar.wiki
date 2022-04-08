@@ -9,7 +9,7 @@ I write the multiplayer menu layout and placed back buttons on every interface. 
 
 # Mathias(Scrum master)
 
-I have reworked the sound implementation as we can easily play music from local storage, assets folder and online URL. I did not have the time to start a music on the server but it will be my first preoccupation for the next sprint. I refactor the code to to get consistent naming convention over the project.
+I have reworked the sound implementation as we can easily play music from local storage, assets folder and online URL. I did not have the time to start a music on the server but it will be my first preoccupation for the next sprint. I refactor the code to get consistent naming convention over the project.
 
 # Joris 
 

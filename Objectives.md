@@ -1,31 +1,31 @@
 ## Main
 
-✔️ Interfaces : Profile Page/Main Menu/Solo Mode/Login/Tutorial page
+Interfaces : Profile Page/Main Menu/Solo Mode/Login/Tutorial page
 
 Profile Page : 
-✔️ - Pseudo
-✔️ - Stats
-- (Edit profile)
+- Pseudo
+- Stats
+-(Edit profile)
 
 Main Menu : 
-✔️ - Access to Solo/Multi/Profile
-✔️ - Logout
+- Access to Solo/Multi/Profile
+- Logout
 
 Login : 
-✔️ - Default when app launched -> access to Main Menu
+- Default when app launched -> access to Main Menu
 
 Solo Mode : 
 - Music on server
-✔️ - Microphone to say the answers
-✔️ - Game over Page
+- Microphone to say the answers
+- Game over Page
 
 Login Page : 
-✔️ - Google Auth
+- Google Auth
 
 Tutorial page : 
 - 10 Local Music 
-✔️ - Microphone to say the answers
-✔️ - Game over Page
+- Microphone to say the answers
+- Game over Page
 
 ----------------------------------------------
 ## Secondary
@@ -37,14 +37,14 @@ Multiplayer Mode :
 - Matchmaking + ranking
 
 Profile Page : 
-✔️ - Avatar
-✔️ - Statistics(WinRate,ranking,elo?,time played)
+- Avatar
+- Statistics(WinRate,ranking,elo?,time played)
 
 Solo/Multiplayer Mode : 
-✔️ - Animation while music is playing
+- Animation while music is playing
 
 Offline mode : 
-✔️ - Works with local Music
+- Works with local Music
 
 Main Mode :
 - Music start at beginning

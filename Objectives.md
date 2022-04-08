@@ -44,7 +44,7 @@ Solo/Multiplayer Mode :
 - ✔️Animation while music is playing
 
 Offline mode : 
-- Works with local Music
+- ✔️ Works with local Music
 
 Main Mode :
 - Music start at beginning

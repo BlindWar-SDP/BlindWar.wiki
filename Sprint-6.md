@@ -5,7 +5,7 @@ I've implemented the fact that the user's information is updated after a game ha
 
 # Artúr 
 
-I write the multiplayer menu layout and placed back buttons on every interface. My work allows smooth navigation between the different activities of the application. I finished by writing the different tests.
+I write the multiplayer menu layout and placed back buttons on every interface. My work allows smooth navigation between the different activities of the application. Some unexpected issues were uncovered that I'll deal with next week, but this didn't create any problems for the issues on hand.
 
 # Mathias(Scrum master)
 

@@ -1,4 +1,4 @@
-Summary for Sprint 3
+Summary for Half Sprint 7
 Mathias
 
 

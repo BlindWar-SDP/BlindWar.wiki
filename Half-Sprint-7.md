@@ -1,20 +1,25 @@
-Summary for Half Sprint 7
-Mathias
+# Summary for Half Sprint 7
+
+## Mathias
 
 
-Henrique
+## Henrique
 
 
-Naël (scrum master)
+## Naël (scrum master)
 
 
-Paul 
+## Paul
 
 
-Joris
+## Joris
 
 
-Artur
+## Artur 
+ 
+
+## Overall team
+
 
 
 Overall team

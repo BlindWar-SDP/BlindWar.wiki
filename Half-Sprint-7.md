@@ -1,12 +1,21 @@
+Summary for Sprint 3
+Mathias
 
-Artur :
 
-Nael :
+Henrique
 
-Joris : 
 
-Matias : 
+Naël (scrum master)
 
-Henrique : 
 
-Paul : 
+Paul 
+
+
+Joris
+
+
+Artur
+
+
+Overall team
+

@@ -1,29 +1,26 @@
 # Summary for Half Sprint 7
 
 ## Mathias
-
 I learned how to use the recycler viewer to implement a scoreboard during a game. I did a little proof of concept and i'm ready to continue working on the game interface.
 
 ## Henrique
-
+I connected the like feature to the database : now the user can see in its profile page which songs was liked.
 
 ## Naël (scrum master)
 I have completed two tasks and began the third : the game modes are added, playlist selection is connected to the database. 
 I cleaned and refactored parts of the project which is why a first PR was necessary.
 
 ## Paul
-
+I worked on the Offline mode : user's information is cached, unlogged users (which do not possess an account yet) can create an account and still 
+save their info.
 
 ## Joris
-
 I began to work on multiplayer connexion with firestore.
 
 ## Artur 
- 
+I fixed some bugs which caused unexpected behaviors related to login/logout.
 
 ## Overall team
 
-
-
-Overall team
+Overall the team is working smoothly, everyone has progressed on their sprint tasks and will try to merge before the next sprint meeting.
 

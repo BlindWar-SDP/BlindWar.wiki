@@ -11,8 +11,7 @@ I have completed two tasks and began the third : the game modes are added, playl
 I cleaned and refactored parts of the project which is why a first PR was necessary.
 
 ## Paul
-I worked on the Offline mode : user's information is cached, unlogged users (which do not possess an account yet) can create an account and still 
-save their info.
+I have improve user's information management and worked on the Offline mode : user's information is cached (if already logged in and open the app without internet, user's info are updated locally and upgraded on database next time the app has internet), and unlogged users (which do not possess an account yet) can create an account and still save their info offline (then, if user create an online account, infos are directly taken from offline account)
 
 ## Joris
 I began to work on multiplayer connexion with firestore.

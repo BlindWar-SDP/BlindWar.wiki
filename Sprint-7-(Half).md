@@ -15,6 +15,7 @@ I cleaned and refactored parts of the project which is why a first PR was necess
 
 ## Joris
 
+I began to work on multiplayer connexion with firestore.
 
 ## Artur 
  

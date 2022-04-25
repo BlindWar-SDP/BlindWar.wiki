@@ -2,6 +2,7 @@
 
 ## Mathias
 
+I learned how to use the recycler viewer to implement a scoreboard during a game. I did a little proof of concept and i'm ready to continue working on the game interface.
 
 ## Henrique
 

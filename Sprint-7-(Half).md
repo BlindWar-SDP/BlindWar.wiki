@@ -4,7 +4,7 @@
 I learned how to use the recycler viewer to implement a scoreboard during a game. I did a little proof of concept and i'm ready to continue working on the game interface.
 
 ## Henrique
-I connected the like feature to the database : now the user can see in its profile page which songs was liked.
+I connected the like feature to the database : now the user can see which songs was liked in its profile page.
 
 ## Naël (scrum master)
 I have completed two tasks and began the third : the game modes are added, playlist selection is connected to the database. 

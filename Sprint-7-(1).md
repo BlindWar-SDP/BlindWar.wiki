@@ -16,7 +16,7 @@ I have improve user's information management and worked on the Offline mode : us
 ## Joris
 I began to work on multiplayer connexion with firestore.
 
-## Artur 
+## Artúr
 I fixed some bugs which caused unexpected behaviors related to login/logout and the back buttons. Also, I looked into how to transform mp3 files for the funny modes.
 
 ## Overall team

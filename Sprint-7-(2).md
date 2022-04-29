@@ -10,7 +10,7 @@ After the reseach I did in the last half-sprint, it was determined that Spotify'
 
 
 # Joris 
-
+I began to implement multiplayer -> two version for the matchmaking, random matchmaking decided by similar elo or connexion to a match via a link. Firestore is used to store the matchs and the game keep a listener on its snapshot to update. Moreover, I began to work on the interface used to create a match. Finally, I resolved warnings and format issues in the entire project.
 
 # Paul
 

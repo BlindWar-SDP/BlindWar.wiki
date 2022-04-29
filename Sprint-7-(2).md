@@ -1,5 +1,5 @@
 # Henrique
-I was able to do the second task of my sprint(adding match history). I had to study the new app architecture to be consistent with the rest. I transformed an activity that I created before into a fragment to make it reusable. I also had to talk with Naël and Paul to handle merging issues(which took more time than needed).
+I was able to do the second task of my sprint(adding match history). I had to study the new app architecture to be consistent with the rest. I transformed an activity that I created before into a fragment to make it reusable. I also had to talk with Naël and Paul to handle merging issues(which took more time than expected).
 
 # Artúr 
 

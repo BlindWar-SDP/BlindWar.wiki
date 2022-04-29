@@ -3,6 +3,8 @@ I was able to do the second task of my sprint(adding match history). I had to st
 
 # Artúr 
 
+After the reseach I did in the last half-sprint, it was determined that Spotify's AFI does not make for a obvious way for reversing music. So we decided that funny modes will be local, so that's what I did.
+
 
 # Mathias
 

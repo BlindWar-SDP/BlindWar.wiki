@@ -1,0 +1,2 @@
+There is only one thing to improve : 
+* Indicate why sometimes entire chunks of code are commented, or delete them if they're no longer needed to avoid confusion. Some parts of the code could be better commented, there are already some useful comments, make sure to at least have basic documentation (i.e. for functions).

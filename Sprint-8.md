@@ -1,4 +1,6 @@
 # Henrique
+I mostly worked on implementing the leaderboard. For this I needed to learn a bit more how to use Firebase. I also talked with Naël to respect the architecture of the app.
+I also spent the other half of the sprint improving the match history with more info. I took inspiration of popular apps on the plays tore that also have such features. I had to spend also quite some time to make the design better. I also improved the like musics section.
 
 
 # Artúr 

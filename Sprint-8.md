@@ -15,7 +15,7 @@ I cleaned the modelview so we can have a different one for the multiplayer. I im
 I made the matchmaking in multiplayer. Now, users can connect to a random match, create a match, or join a private match. To join a match the user can share and use a Dynamic link which is also displayed as a QR code. My time estimate was not accurate because this task needed to change a lot of classes and create new ones. Moreover, dynamic links were new to me (great destabilization ^^'). Users can play in only one match, if they deconnect during a match, the interface change when they reconnect, they can only rejoin the match or quit it.
 
 # Paul
-
+I had to clean the hard codded string in the code base, improve the interfaces coherence and add an anonymous account creation. Those things have been done in my local repo, but not all of theme are merge in main yet as they are not completely tested. I also encounter some strange error while running main branch tests locally, and this did not help me with my tasks.
 
 # Naël 
 My tasks for this sprint were to implement a QRCodeGenerator that would be used to invite players to a game, and cleaning some parts of the project by improving the test suite and fix maintainability issues. My time estimates were accurate and I had no other problems in general.

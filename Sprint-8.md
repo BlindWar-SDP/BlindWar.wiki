@@ -22,4 +22,4 @@ My tasks for this sprint were to implement a QRCodeGenerator that would be used 
 
 # Overall
 
-Overall, 
+Overall the team is working smoothly, even though the destabilization tasks forced us to change up a bit.

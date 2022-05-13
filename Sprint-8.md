@@ -7,7 +7,7 @@ I also spent the other half of the sprint improving the match history with more 
 
 
 # Mathias
-
+I cleaned the modelview so we can have a different one for the multiplayer. I implement a recycler view and a custom adapter to get a scoreboard while playing in multiplayer. I also start working on a final result fragment which will display the score of each player of a game. I have to write some new test to test the new features I have implemented, I will do it next sprint !
 
 # Joris 
 I made the matchmaking in multiplayer. Now, users can connect to a random match, create a match, or join a private match. To join a match the user can share and use a Dynamic link which is also displayed as a QR code. My time estimate was not accurate because this task needed to change a lot of classes and create new ones. Moreover, dynamic links were new to me (great destabilization ^^'). Users can play in only one match, if they deconnect during a match, the interface change when they reconnect, they can only rejoin the match or quit it.

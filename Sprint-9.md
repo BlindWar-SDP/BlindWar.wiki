@@ -8,6 +8,8 @@
 
 ## Naël
 
+VIEW MODEL mothafockas
+
 
 ## Paul (scrum master)
 

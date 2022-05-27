@@ -15,7 +15,7 @@ My tasks for this week were to improve the UI and testing. My estimates were cor
 This sprint was about the user data update while connection loss: this is now enable. I also improve test coverage of some activities and adapt user interface to the app's design identity.
 
 ## Joris
-My print's tasks was scoreboard, multiplayer mode and bug fixing. This was a necessary work for the app to be enjoyable as an online user. Team work takes place this sprint and went well. Some unexpected behaviour have been discovered and resolved this way.
+My sprint's tasks were the scoreboard, the multiplayer mode and some bug fixing. This was a necessary work for the app to be enjoyable as an online user. Team work takes place this sprint and went well. Some unexpected behaviour have been discovered and resolved. There is a lot of bugs which has been removed, as the matchId bug, some matchmaking issues and even a dynamic link enhancement has been added. The matchMaking is working and the multiplayer and scoreboard works during the game.
 
 
 ## Artur

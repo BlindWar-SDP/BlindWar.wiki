@@ -8,7 +8,7 @@ My tasks was about the multiplayer game play, which I had to do with Joris and M
 
 ## Naël
 
-VIEW MODEL mothafockas
+My tasks for this week were to improve the UI and testing. My estimates were correct for the most part. I also wrote the video script for the Battle of the Apps selection.
 
 
 ## Paul (scrum master)

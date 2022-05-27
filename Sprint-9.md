@@ -15,7 +15,7 @@ My tasks for this week were to improve the UI and testing. My estimates were cor
 This sprint was about the user data update while connection loss: this is now enable. I also improve test coverage of some activities and adapt user interface to the app's design identity.
 
 ## Joris
-This 
+My print's tasks was scoreboard, multiplayer mode and bug fixing. This was a necessary work for the app to be enjoyable as an online user. Team work takes place this sprint and went well. Some unexpected behaviour have been discovered and resolved this way.
 
 
 ## Artur
@@ -24,4 +24,4 @@ For this task I had to fix bugs that impact user experience, one for hardcoded p
 
 
 ## Overall team
-
+Sprint 9 went well for the BlindWar Team. Some important bug fix have been resolved - team work had been necessary for this and it was pretty cool - UI have been update to improve user dependence to the awsome app that is BlindWar. Thanks to the whole team for this amazing semester !

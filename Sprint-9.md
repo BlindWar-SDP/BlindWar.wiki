@@ -4,7 +4,7 @@
 This Sprint, I add the welcome music for more convenience to the user. This improves happiness in the world, never underestimate waves' power. I also help teammates for debugging the multiplayer in order to enable sharing great moment between music-fan that might be friend.
 
 ## Henrique
-My tasks was about the multiplayer game play. I update the scoreboard for every player in a match, set the same characteristics and synchronize the match for every player. Now the match have timer in order to avoid eternal match if someone left its phone alone. I also adapt the code for important bugfix.
+My tasks was about the multiplayer game play, which I had to do with Joris and Mathias. I update the scoreboard for every player in a match, set the same characteristics and synchronize the match for every player. Now the match have timer in order to avoid eternal match if someone left its phone alone. I also adapted the code for important bugfix with Mathias. I also moved the like button to the correct place.
 
 ## Naël
 
